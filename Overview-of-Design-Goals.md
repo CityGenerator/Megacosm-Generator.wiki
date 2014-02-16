@@ -1,0 +1,31 @@
+The primary goal of Megacosm Generator is to replace CityGenerator in it's entirety.
+
+Rather than "building-up" the way that CityGenerator did, Megacosm Generator's goal is to "drill-down" from higher-levels. Along the way there will be individual generators thaeo
+
+# Level 1: StarSystem
+* Stars
+* Planet
+
+# Level 2: Planet
+* Moons
+* Continents
+* Races
+* Civilization Level
+* Climate
+
+# Level 3: Continent
+* Countries
+* Geographic Landmarks
+
+# Level 4: Country
+* Points of Interest
+* Government
+* Cities
+
+# Level 5: City
+* Businesses
+* Population Breakdowns
+* Local Government
+* Individuals
+
+Each level builds on the one before it.
