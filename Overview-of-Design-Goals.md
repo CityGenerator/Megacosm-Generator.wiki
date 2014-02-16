@@ -20,6 +20,7 @@ Rather than "building-up" the way that CityGenerator did, Megacosm Generator's g
 # Level 4: Country
 * Points of Interest
 * Government
+* Flags
 * Cities
 
 # Level 5: City
@@ -28,4 +29,15 @@ Rather than "building-up" the way that CityGenerator did, Megacosm Generator's g
 * Local Government
 * Individuals
 
-Each level builds on the one before it.
+Each level builds on the one before it. On top of that, there is a plethora of one-off generators that are simply useful for a GM to have:
+
+# One-off Generators
+* Potions
+* Magic Items
+* Treasure
+* Legends
+* Job Postings
+* Various Name Generators
+* Rumors
+* NPCs
+* Bonds
