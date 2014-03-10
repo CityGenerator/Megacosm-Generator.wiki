@@ -55,4 +55,4 @@ You'll notice the text area looks like some sorta special code- it's called JSON
 
 I should also mention the seemingly redundant "score" value that's included. That's a lazy shortcut I took to simplify some code, which is outside the scope of this conversation. The important part is to make sure it matches the actual score.
 
-So why don't I use JSON for the other stuff? Simplicity, mostly.
+So why don't I use JSON for the other stuff? Simplicity, mostly. There's no need to add an extra layer to most of the lists, but in general sorted sets need it.
