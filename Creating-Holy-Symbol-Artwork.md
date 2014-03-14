@@ -56,7 +56,7 @@ To triple it, shrink them down a little more and place a third symbol between an
 
 Note that for the triple, all three items are oriented the same way- this does not need to be the case as long as it's obviously a triad of the same symbol.
 
-## Upside-Down, Sideways and tilted
+## Upside-Down, Tilted and Sideways
 
 These can be accomplished by literally flipping the image or rotating it. In general, the image should rotate to the right for consistency's sake, but that's not a solid rule. Tilted should be 8-45 degrees, sideways should be a full 90 degrees.
 
@@ -67,11 +67,15 @@ These can be accomplished by literally flipping the image or rotating it. In gen
 ## All About Branding
 
 The following I took from texas cattle branding- circling, rocking and swinging. I'm not too picky about the implementation as long as it matches the images style and isn't overly detailed.
-![Ankh circled](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhcircle.png)
+
+![Ankh circled](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhcircled.png)
 ![Ankh swinging](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhswinging.png)
 ![Ankh rocking](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhrocking.png)
 
 ## Fire it up
 
-The final version is "burning"... This could appear in several different ways- I'm open to new implementations.
+The final version is "burning"... This could appear in several different ways- I'm open to new implementations. I achieved this by using bars of red, white and yellow, then dragging the smudge tool back and forth dozens of times. I'm sure there's a more efficient way.
+
 ![Ankh burning](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhburning.png)
+
+![Axe burning](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/axeburning.png)
