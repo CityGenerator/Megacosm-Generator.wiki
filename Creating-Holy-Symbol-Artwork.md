@@ -15,7 +15,7 @@ For simplicity's sake, we'll start at the top of [the list](https://github.com/C
   
 3. Look at the various examples and find a general design that you like. Make sure to keep it somewhat generic and monochromatic; you're gonna make parts of the symbol transparent so the deity's color bleeds through.
 
-4. Using the plethora of tools at your disposal, create a line-drawing version of the symbol on the transparent label (you should use a paintbrush for the drawing to create a smooth, blurred edge). 
+4. Using the plethora of tools at your disposal, create a line-drawing version of the symbol on the transparent layer (you should use a paintbrush for the drawing to create a smooth, blurred edge). 
 
 5. When complete, select the negative space outside and around the symbol, and "grow" the selected area by a few pixels so it overlaps the semi-transparent part of your lines.
 
