@@ -21,3 +21,52 @@ Look at the various examples and find a general design that you like. Make sure 
 5. create a transparent layer underneath of your drawing, switch to that layer, and then fill the selected area with white; What you're left with is something like this:
 
 ![Ankh](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankh.png)
+
+This is where layer groupings come in handy. Take the layers you just created and place them in a layer group, entitled "original", or something like that. We'll be cloning this for all future layers.
+
+## Broken and Fragmented
+
+Clone the original layer group, then hide the original group, and rename the new group to "broken".
+
+Broken is fairly easy- you simply break the image in two as if it were a piece of chocolate. I draw a dividing line, select half, cut and paste it to it's own layer, and move it slightly askew. Afterwards I touch up the break line to be nice and obvious. Finally I delete the white background layer and recreate it to ensure that my symbol is still transparent:
+
+![AnkhBroken](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhbroken.png)
+
+Fragmented is similar, just more pieces:
+
+![AnkhFragmented](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhfragmented.png)
+
+## Double it and triple it
+
+Clone the original layer group, then hide the other groups, and rename the new group to "double".
+
+A Double symbol could be done multiple ways, depending on the base symbol; they might be side-by side, overlapping slightly, a mirror image, or above one another. You will also have to shink your symbol to get it to fit peacefully with another symbol-the ankh is resized from 500px to 300 or 400px.
+
+Whatever you choose, make sure it can't be mistaken for two of a single version of the symbol. The Ankhs, for example, have overlapping and merged limbs, whereas the axes are mirrored.
+
+![AnkhBroken](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhdouble.png)
+
+![AxeDouble](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/axedouble.png)
+
+You'll also notice that the handle of the axe does in fact have color; a little bit is ok, as long as different deities colors are still prevalent.
+
+To triple it, shrink them down a little more and place a third symbol between and above the other two, creating a pyramid.
+
+![AxeTriple](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/axetriple.png)
+
+Note that for the triple, all three items are oriented the same way- this does not need to be the case as long as it's obviously a triad of the same symbol.
+
+## Upside-Down, Sideways and tilted
+
+These can be accomplished by literally flipping the image or rotating it. In general, the image should rotate to the right for consistency's sake, but that's not a solid rule. Tilted should be 8-45 degrees, sideways should be a full 90 degrees.
+
+## All About Branding
+
+The following I took from texas cattle branding- circling, rocking and swinging. I would prefer to reuse the circle, rocker and swing between variations to e
+
+
+LPUSH deity_holysymbol_type circled
+LPUSH deity_holysymbol_type rocking
+LPUSH deity_holysymbol_type swinging
+
+LPUSH deity_holysymbol_type burning
