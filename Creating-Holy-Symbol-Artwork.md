@@ -60,13 +60,18 @@ Note that for the triple, all three items are oriented the same way- this does n
 
 These can be accomplished by literally flipping the image or rotating it. In general, the image should rotate to the right for consistency's sake, but that's not a solid rule. Tilted should be 8-45 degrees, sideways should be a full 90 degrees.
 
+![Ankh upside down](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhupside-down.png)
+![Ankh tilted](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhtilted.png)
+![Ankh sideways](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhsideways.png)
+
 ## All About Branding
 
-The following I took from texas cattle branding- circling, rocking and swinging. I would prefer to reuse the circle, rocker and swing between variations to e
+The following I took from texas cattle branding- circling, rocking and swinging. I'm not too picky about the implementation as long as it matches the images style and isn't overly detailed.
+![Ankh circled](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhcircle.png)
+![Ankh swinging](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhswinging.png)
+![Ankh rocking](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhrocking.png)
 
+## Fire it up
 
-LPUSH deity_holysymbol_type circled
-LPUSH deity_holysymbol_type rocking
-LPUSH deity_holysymbol_type swinging
-
-LPUSH deity_holysymbol_type burning
+The final version is "burning"... This could appear in several different ways- I'm open to new implementations.
+![Ankh burning](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhburning.png)
