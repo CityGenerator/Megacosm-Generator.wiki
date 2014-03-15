@@ -25,7 +25,7 @@ For simplicity's sake, we'll start at the top of [the list](https://github.com/C
 
 This is where layer groupings come in handy. Take the layers you just created and place them in a layer group, entitled "original", or something like that. We'll be cloning this for all future layers.
 
-## Broken and Fragmented
+## Broken, Fragmented and divided.
 
 Clone the original layer group, then hide the original group, and rename the new group to "broken".
 
@@ -36,6 +36,10 @@ Broken is fairly easy- you simply break the image in two as if it were a piece o
 Fragmented is similar, just more pieces:
 
 ![AnkhFragmented](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhfragmented.png)
+
+Divided is kinda different- find the best place to split the object in half and slice it with a solid black line, then twist the parts to open the split:
+
+![Ankhdivided](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/feature/deitysymbol/static/images/deity/ankhdivided.png)
 
 ## Double it and triple it
 
