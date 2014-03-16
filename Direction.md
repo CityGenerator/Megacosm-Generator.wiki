@@ -11,11 +11,11 @@ The following generators are either brand new, or have their own stand-alone pag
 * [Business](http://megacosm.morgajel.net/business) (new standalone page)
 * [Continent](http://megacosm.morgajel.net/continent) (new standalone page)
 * [Country](http://megacosm.morgajel.net/country) (Completely new)
-* Moon (Completely new)
+* [Moon](http://megacosm.morgajel.net/moon) (Completely new)
 * [Planet](http://megacosm.morgajel.net/planet) (replaced worldGenerator)
 * [Sect](http://megacosm.morgajel.net/sect) (completely new)
-* Star (completely new)
-* StarSystem (completely new)
+* [Star](http://megacosm.morgajel.net/star) (completely new)
+
 
 ### Everyone gets a Builder!
 
