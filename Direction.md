@@ -4,7 +4,7 @@ Now that I've gotten most of the generators migrated from CityGenerator to Megac
 
 On top of several brand new generators and now stand-alone generators, I've overshot the scope in a few important areas.
 
-## New Generators!
+### New Generators!
 
 The following generators are either brand new, or have their own stand-alone page:
 
