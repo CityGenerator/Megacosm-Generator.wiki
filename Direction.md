@@ -101,7 +101,6 @@ Now that all of the content is in simple data files, adding a new line is super 
 I'm going to break these down into groups:
 
 #### Can Implement now
-* Pages and builders for all generators (moon, star, and starsystem need it)
 * CurrencyGenerator.pm - An easy-to-implement generator, It just requires time and a review
 * EventGenerator.pm - An easy-to-implement generator, It just requires time and a review
 * GovtGenerator.pm - An easy-to-implement generator, It just requires time and a review
