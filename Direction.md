@@ -66,13 +66,13 @@ For comparison's sake, here's what I have done:
 * [Deity](http://megacosm.morgajel.net/deity)
 * [Legend](http://megacosm.morgajel.net/legend)
 * [MagicItem](http://megacosm.morgajel.net/magicitem)
-* Moon
+* [Moon](http://megacosm.morgajel.net/moon)
 * [NPC](http://megacosm.morgajel.net/npc)
 * [Planet](http://megacosm.morgajel.net/planet)
 * [Rumor](http://megacosm.morgajel.net/rumor)
 * [Sect](http://megacosm.morgajel.net/sect)
-* Star
-* StarSystem
+* [Star](http://megacosm.morgajel.net/star)
+
 
 ## Moving Forward
 
