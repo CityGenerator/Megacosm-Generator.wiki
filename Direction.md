@@ -1,0 +1,118 @@
+Now that I've gotten most of the generators migrated from CityGenerator to Megacosm Generator, I figured I needed to sit down and calculate what work is left. (For this exercise, I'm looking at whether or not I have a functional generator, not whether it is 100% functionally matched.)
+
+## New Things
+
+On top of several brand new generators and now stand-alone generators, I've overshot the scope in a few important areas.
+
+## New Generators!
+
+The following generators are either brand new, or have their own stand-alone page:
+
+* Business.py (new standalone page)
+* Continent.py (new standalone page)
+* Country.py (Completely new)
+* Moon.py (Completely new)
+* Planet.py (replaced worldGenerator
+* Sect.py (completely new)
+* Star.py (completely new)
+* StarSystem.py (completely new)
+
+### Everyone gets a Builder!
+
+Pretty much all of the generators now come with rudimentary builders- they aren't perfect, but they're light years ahead of what citygenerator had.
+
+### Images!
+
+Probably one of the larger TODO items is the addition of images to certain generators; I've already started on both magic item potions and deity holy symbols; I feel they add a lot to the generator, but are very time intensive and tedious to create.
+
+### A Database!
+
+Now that I'm using Redis for the backend, I don't have to worry about content mass like I did with the XML files- if I have 104 different business types, I don't need to read and parse a 300k xml file into memory; I just randomly select a business name key, then query for it's information. Performance has been much improved.
+
+### New Data Format!
+
+With XML gone, the data is in a much more regex-able format, which makes it easier for me to use with vim, and lowers the bar for new  developers looking to assist.
+
+## Missing Generators
+
+Looking at actual generator pages and modules, here's the tally of generators left.
+
+* AdventureGenerator.pm
+* AstronomyGenerator.pm
+* citygenerator
+* ClimateGenerator.pm
+* ConditionGenerator.pm
+* crittergenerator
+* CurrencyGenerator.pm
+* EventGenerator.pm
+* flaggenerator
+* GovtGenerator.pm
+* MilitaryGenerator.pm
+* misfiregenerator
+* multiflaggenerator
+* MythGenerator.pm
+* postinggenerator
+* RegionGenerator.pm
+* resourcegenerator
+* wantedpostergenerator
+
+For comparison's sake, here's what I have done:
+
+* Bond.py
+* Business.py
+* Continent.py
+* Country.py
+* Cuisine.py
+* Deity.py
+* Legend.py
+* MagicItem.py
+* Moon.py
+* NPC.py
+* Planet.py
+* Rumor.py
+* Sect.py
+* Star.py
+* StarSystem.py
+
+## Moving Forward
+
+So, what needs focus? Let break them up into groups:
+
+### Images / Artistic Touch
+* More Holy Symbols Images - I have over 100 deity symbols with 13 variations. These need to be created.
+* More Magic Item Images - The potion bottle turned out great, but there's a lot more to do.
+* Business storefronts - I'd like to do something similar with businesses to give them a little flavor.
+
+### Layout / HTML
+* Layout Improvement - The current layout is responsive and minimal, but very bland. It needs professional help.
+
+### Maps / JS
+* City Maps - Need to be reimplemented.
+* Country Maps - Needs to be reimplemented.
+* Region Maps with Encounter points - Needs to be implemented.
+* Flag display needs to be rewritten to work with new generator data.
+
+### Generators / Python
+
+I'm going to break these down into groups:
+
+#### Can Implement now
+* CurrencyGenerator.pm - An easy-to-implement generator, It just requires time and a review
+* EventGenerator.pm - An easy-to-implement generator, It just requires time and a review
+* GovtGenerator.pm - An easy-to-implement generator, It just requires time and a review
+* MilitaryGenerator.pm - An easy-to-implement generator, It just requires time and a review
+* misfiregenerator - An easy-to-implement generator, It just requires time and a review
+* MythGenerator.pm - An easy-to-implement generator, It just requires time and a review
+* postinggenerator - An easy-to-implement generator, It just requires time and a review
+* wantedpostergenerator - An easy-to-implement generator, It just requires time and a review
+
+#### Not Looking Forward to Implementing
+* AdventureGenerator - Needs to be more than just a title. Branch started for it.
+* ConditionGenerator.pm and ClimateGenerator.pm - I need to rethink what this means and where it pulls information from.
+* crittergenerator - I was unhappy with the results from this. Needs new data and method.
+
+#### Last and Most Important
+* flaggenerator  - Requires rethinking of the current implementation as well as the javascript frontend
+* resourcegenerator - a lot of data manipulation will be needed. Will potentially need to be split up
+* RegionGenerator.pm -  This will require a good deal of thought, probably right before doing CityGenerator
+* citygenerator - This is the motherload... The last one I'll work on.
