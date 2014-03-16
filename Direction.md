@@ -8,14 +8,14 @@ On top of several brand new generators and now stand-alone generators, I've over
 
 The following generators are either brand new, or have their own stand-alone page:
 
-* Business.py (new standalone page)
-* Continent.py (new standalone page)
-* Country.py (Completely new)
-* Moon.py (Completely new)
-* Planet.py (replaced worldGenerator
-* Sect.py (completely new)
-* Star.py (completely new)
-* StarSystem.py (completely new)
+* [Business](http://megacosm.morgajel.net/business) (new standalone page)
+* [Continent](http://megacosm.morgajel.net/continent) (new standalone page)
+* [Country](http://megacosm.morgajel.net/country) (Completely new)
+* Moon (Completely new)
+* [Planet](http://megacosm.morgajel.net/planet) (replaced worldGenerator)
+* [Sect](http://megacosm.morgajel.net/sect) (completely new)
+* Star (completely new)
+* StarSystem (completely new)
 
 ### Everyone gets a Builder!
 
@@ -23,7 +23,7 @@ Pretty much all of the generators now come with rudimentary builders- they aren'
 
 ### Images!
 
-Probably one of the larger TODO items is the addition of images to certain generators; I've already started on both magic item potions and deity holy symbols; I feel they add a lot to the generator, but are very time intensive and tedious to create.
+Probably one of the larger TODO items is the addition of images to certain generators; I've already started on both [magic item potions](http://megacosm.morgajel.net/magicitem?magicitem_kind=potion) and [deity holy symbols](http://megacosm.morgajel.net/deity); I feel they add a lot to the generator, but are very time intensive and tedious to create.
 
 ### A Database!
 
@@ -31,7 +31,7 @@ Now that I'm using Redis for the backend, I don't have to worry about content ma
 
 ### New Data Format!
 
-With XML gone, the data is in a much more regex-able format, which makes it easier for me to use with vim, and lowers the bar for new  developers looking to assist.
+With XML gone, the data is in a much more [regex-able format](https://github.com/CityGenerator/Megacosm-Generator/tree/develop/data), which makes it easier for me to use with vim, and lowers the bar for new  developers looking to assist.
 
 ## Missing Generators
 
@@ -58,33 +58,33 @@ Looking at actual generator pages and modules, here's the tally of generators le
 
 For comparison's sake, here's what I have done:
 
-* Bond.py
-* Business.py
-* Continent.py
-* Country.py
-* Cuisine.py
-* Deity.py
-* Legend.py
-* MagicItem.py
-* Moon.py
-* NPC.py
-* Planet.py
-* Rumor.py
-* Sect.py
-* Star.py
-* StarSystem.py
+* [Bond](http://megacosm.morgajel.net/bond) 
+* [Business](http://megacosm.morgajel.net/business) 
+* [Continent](http://megacosm.morgajel.net/continent)
+* [Country](http://megacosm.morgajel.net/country)
+* [Cuisine](http://megacosm.morgajel.net/cuisine)
+* [Deity](http://megacosm.morgajel.net/deity)
+* [Legend](http://megacosm.morgajel.net/legend)
+* [MagicItem](http://megacosm.morgajel.net/magicitem)
+* Moon
+* [NPC](http://megacosm.morgajel.net/npc)
+* [Planet](http://megacosm.morgajel.net/planet)
+* [Rumor](http://megacosm.morgajel.net/rumor)
+* [Sect](http://megacosm.morgajel.net/sect)
+* Star
+* StarSystem
 
 ## Moving Forward
 
 So, what needs focus? Let break them up into groups:
 
 ### Images / Artistic Touch
-* More Holy Symbols Images - I have over 100 deity symbols with 13 variations. These need to be created.
-* More Magic Item Images - The potion bottle turned out great, but there's a lot more to do.
+* More Holy Symbols Images - I have over [100 deity symbols](https://github.com/CityGenerator/Megacosm-Generator/blob/feature/deitysymbol/data/deity.data#L338) with [13 variations](https://github.com/CityGenerator/Megacosm-Generator/blob/feature/deitysymbol/data/deity.data#L307). These need to be created.
+* More Magic Item Images - The [potion bottle](https://github.com/CityGenerator/Megacosm-Generator/blob/develop/static/images/potion.png) turned out great, but there's a lot more to do.
 * Business storefronts - I'd like to do something similar with businesses to give them a little flavor.
 
 ### Layout / HTML
-* Layout Improvement - The current layout is responsive and minimal, but very bland. It needs professional help.
+* Layout Improvement - The current layout is responsive and minimal thanks to bootstrap, but is visually bland. It needs professional help.
 
 ### Maps / JS
 * City Maps - Need to be reimplemented.
@@ -97,6 +97,7 @@ So, what needs focus? Let break them up into groups:
 I'm going to break these down into groups:
 
 #### Can Implement now
+* Pages and builders for all generators (moon, star, and starsystem need it)
 * CurrencyGenerator.pm - An easy-to-implement generator, It just requires time and a review
 * EventGenerator.pm - An easy-to-implement generator, It just requires time and a review
 * GovtGenerator.pm - An easy-to-implement generator, It just requires time and a review
@@ -116,3 +117,6 @@ I'm going to break these down into groups:
 * resourcegenerator - a lot of data manipulation will be needed. Will potentially need to be split up
 * RegionGenerator.pm -  This will require a good deal of thought, probably right before doing CityGenerator
 * citygenerator - This is the motherload... The last one I'll work on.
+
+
+I'm going to begin the process of creating tickets for all of this- if you're interested in pitching in, please let me know.
