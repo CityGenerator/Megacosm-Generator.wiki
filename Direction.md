@@ -78,6 +78,10 @@ For comparison's sake, here's what I have done:
 
 So, what needs focus? Let break them up into groups:
 
+### Content / Simple Text
+
+Now that all of the content is in simple data files, adding a new line is super easy. Many of the generators are in need of more content, and this is something that anyone can do.
+
 ### Images / Artistic Touch
 * More Holy Symbols Images - I have over [100 deity symbols](https://github.com/CityGenerator/Megacosm-Generator/blob/feature/deitysymbol/data/deity.data#L338) with [13 variations](https://github.com/CityGenerator/Megacosm-Generator/blob/feature/deitysymbol/data/deity.data#L307). These need to be created.
 * More Magic Item Images - The [potion bottle](https://github.com/CityGenerator/Megacosm-Generator/blob/develop/static/images/potion.png) turned out great, but there's a lot more to do.
