@@ -43,7 +43,6 @@ Looking at actual generator pages and modules, here's the tally of generators le
 * ClimateGenerator.pm
 * ConditionGenerator.pm
 * crittergenerator
-* CurrencyGenerator.pm
 * EventGenerator.pm
 * flaggenerator
 * GovtGenerator.pm
@@ -63,6 +62,7 @@ For comparison's sake, here's what I have done:
 * [Continent](http://megacosm.morgajel.net/continent)
 * [Country](http://megacosm.morgajel.net/country)
 * [Cuisine](http://megacosm.morgajel.net/cuisine)
+* [Currency](http://megacosm.morgajel.net/currency)
 * [Deity](http://megacosm.morgajel.net/deity)
 * [Legend](http://megacosm.morgajel.net/legend)
 * [MagicItem](http://megacosm.morgajel.net/magicitem)
@@ -101,14 +101,13 @@ Now that all of the content is in simple data files, adding a new line is super 
 I'm going to break these down into groups:
 
 #### Can Implement now
-* CurrencyGenerator.pm - An easy-to-implement generator, It just requires time and a review
+* misfiregenerator - An easy-to-implement generator, It just requires time and a review
+* wantedpostergenerator - An easy-to-implement generator, It just requires time and a review
+* postinggenerator - An easy-to-implement generator, It just requires time and a review
 * EventGenerator.pm - An easy-to-implement generator, It just requires time and a review
+* MythGenerator.pm - An easy-to-implement generator, It just requires time and a review
 * GovtGenerator.pm - An easy-to-implement generator, It just requires time and a review
 * MilitaryGenerator.pm - An easy-to-implement generator, It just requires time and a review
-* misfiregenerator - An easy-to-implement generator, It just requires time and a review
-* MythGenerator.pm - An easy-to-implement generator, It just requires time and a review
-* postinggenerator - An easy-to-implement generator, It just requires time and a review
-* wantedpostergenerator - An easy-to-implement generator, It just requires time and a review
 
 #### Not Looking Forward to Implementing
 * AdventureGenerator - Needs to be more than just a title. Branch started for it.
