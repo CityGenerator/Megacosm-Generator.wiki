@@ -47,7 +47,6 @@ Looking at actual generator pages and modules, here's the tally of generators le
 * flaggenerator
 * GovtGenerator.pm
 * MilitaryGenerator.pm
-* misfiregenerator
 * multiflaggenerator
 * MythGenerator.pm
 * postinggenerator
@@ -66,6 +65,7 @@ For comparison's sake, here's what I have done:
 * [Deity](http://megacosm.morgajel.net/deity)
 * [Legend](http://megacosm.morgajel.net/legend)
 * [MagicItem](http://megacosm.morgajel.net/magicitem)
+* [Misfire](http://megacosm.morgajel.net/misfire)
 * [Moon](http://megacosm.morgajel.net/moon)
 * [NPC](http://megacosm.morgajel.net/npc)
 * [Planet](http://megacosm.morgajel.net/planet)
@@ -101,7 +101,6 @@ Now that all of the content is in simple data files, adding a new line is super 
 I'm going to break these down into groups:
 
 #### Can Implement now
-* misfiregenerator - An easy-to-implement generator, It just requires time and a review
 * wantedpostergenerator - An easy-to-implement generator, It just requires time and a review
 * postinggenerator - An easy-to-implement generator, It just requires time and a review
 * EventGenerator.pm - An easy-to-implement generator, It just requires time and a review
@@ -119,6 +118,5 @@ I'm going to break these down into groups:
 * resourcegenerator - a lot of data manipulation will be needed. Will potentially need to be split up
 * RegionGenerator.pm -  This will require a good deal of thought, probably right before doing CityGenerator
 * citygenerator - This is the motherload... The last one I'll work on.
-
 
 I'm going to begin the process of creating tickets for all of this- if you're interested in pitching in, please let me know.
