@@ -90,10 +90,15 @@ The final version is "burning"... This could appear in several different ways- I
 So, like what you see and are familiar with Gimp? I could use some help.
 
 The current list can be found [here](https://github.com/CityGenerator/Megacosm-Generator/tree/develop/static/images/deity). This contains everything that I've done and checked in.
+
 1. The simplest way to get started is to fork the repo.
+
 2. Once you have the repo downloaded, open [others.xcf](https://github.com/CityGenerator/Megacosm-Generator/blob/develop/static/images/deity/others.xcf) and select a given symbol to work on (and make sure it doesn't already exist!). Make sure to let me know that you're working on it.
+
 3. Once you have a symbol to work with, save it as it's own xcf file.
+
 4. Start creating the 13 variations of that symbol and save them as pngs. Make sure to leave part of the image transparent so the deity color can bleed through.
+
 5. Commit the results to your local copy, push the results to your origin, and send me a pull request.
 
 If you feel this is something you could really do, I'd love to have the help.
