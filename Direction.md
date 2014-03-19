@@ -51,7 +51,6 @@ Looking at actual generator pages and modules, here's the tally of generators le
 * MythGenerator.pm
 * postinggenerator
 * resourcegenerator
-* wantedpostergenerator
 
 For comparison's sake, here's what I have done:
 
@@ -72,6 +71,7 @@ For comparison's sake, here's what I have done:
 * [Rumor](http://megacosm.morgajel.net/rumor)
 * [Sect](http://megacosm.morgajel.net/sect)
 * [Star](http://megacosm.morgajel.net/star)
+* [Wanted](http://megacosm.morgajel.net/wanted)
 
 
 ## Moving Forward
@@ -101,7 +101,6 @@ Now that all of the content is in simple data files, adding a new line is super 
 I'm going to break these down into groups:
 
 #### Can Implement now
-* wantedpostergenerator - An easy-to-implement generator, It just requires time and a review
 * postinggenerator - An easy-to-implement generator, It just requires time and a review
 * EventGenerator.pm - An easy-to-implement generator, It just requires time and a review
 * MythGenerator.pm - An easy-to-implement generator, It just requires time and a review
