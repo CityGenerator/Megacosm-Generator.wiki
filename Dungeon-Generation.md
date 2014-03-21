@@ -7,7 +7,7 @@ I could do a completely text-only description. It'd be super lame without a map-
 The first real option is to create a procedurally generated path and rooms, ala Rogue-like games. I've never done this sorta thing before, so it could be very interesting, but I'd want resolution higher than just octothorpes and periods. I want graphics.
 
 ## Geomorphic Tiles
-The second option is to do something more like Dave's Mapper with Dungeon Tiles. It would require more graphic effort, but if I made them with the same 5x5 geomorphic pattern that Dave uses, I could potentially import them.
+The second option is to do something more like [Dave's Mapper](http://davesmapper.com) with Dungeon Tiles. It would require more graphic effort, but if I made them with the same 5x5 geomorphic pattern that Dave uses, I could potentially import them.
 
 ## Hybrid Rogue-Like/Micro-Tiles
 The third option is to do rogue-like micro-tiles; rather than having a 5x5 form factor with the standard # format, draw out the map in rogue-like fashion , then layer it with 2x2 tiles that were only 40x40 pixels.
