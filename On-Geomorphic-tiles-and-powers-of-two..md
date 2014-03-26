@@ -2,6 +2,7 @@ So, after my disappointment with microtiles, I've had to rethink how I want to d
 
 A standard geomorphy tile  has four sides, each with two connectors. They work because there's consistency- you can rely on each tile to have those connectors in exactly the same spots- every tile can be rotated four times and still line up with any side of any tile.
 
+
 That's pretty standard, so how can we make it more exciting? what if "no connectors" was also an option? Four sides with a binary "on/off" (ignore the fact that there are two connectors on each side) setting gives us 16 possible configurations- 0000 through 1111. If we allow rotations (0101 is the same as (1010), that gets us down to 6 tile styles with 4 possible rotations (0, 90,180, and 270 degrees of rotation), which can be represented from 00 to 11.
 
 Ergo, we can represent any tile in any configuration with 3 bits for tileID, and 2 bits for rotation.
