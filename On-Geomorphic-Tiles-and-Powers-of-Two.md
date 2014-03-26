@@ -1,6 +1,6 @@
 So, after my disappointment with microtiles, I've had to rethink how I want to draw maps. The next attempt will involve geomorphs, but I truthfully hate the consistency of their connectors. So, how do I get around that? Lets try a simple exercise.
 
-A standard geomorphy tile  has four sides, each with two connectors. They work because there's consistency- you can rely on each tile to have those connectors in exactly the same spots- every tile can be rotated four times and still line up with any side of any tile.
+A standard geomorph tile  has four sides, each with two connectors. They work because there's consistency- you can rely on each tile to have those connectors in exactly the same spots- every tile can be rotated four times and still line up with any side of any tile.
 
 [[geomorph.png]]
 
