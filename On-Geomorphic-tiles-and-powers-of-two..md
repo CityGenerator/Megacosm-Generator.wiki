@@ -12,6 +12,7 @@ Ergo, we can represent any tile in any configuration with 3 bits for tileID, and
 Now that I've worked out the math, lets talk implementation.
 
 say we have a 4x4 grid of tiles.
+
     # # # #      0 1 2 3
     # # # #  or  4 5 6 7
     # # # #      8 9 A B
