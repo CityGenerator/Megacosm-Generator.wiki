@@ -19,6 +19,8 @@ say we have a 4x4 grid of tiles.
     # # # #      8 9 A B
     # # # #      C D E F
 
+[[geomorphmap0.png]]
+
 How do we select which tiles have solid sides? The obvious choice is to have the outer walls be flat, and we'll come back to that. First lets throw all of our tiles into an array and shuffle it:
 
     [ A, 3, 6, 7, C, 2, 1, E, 4, 5, 8, B, F, 9, D, 0 ]
@@ -42,6 +44,9 @@ With each tile, we check to see if it's neighbors have been defined:
 * **D** - D is on the side of the grid and has three defined neighbors. open on the right, solid on the top left and bottom. no decisions. type 2, rotation of 1
 * **0** - 0 is in the corner of the grid and has two defined neighbors. top, left and bottom are solid, right is open.
 
+The results looks something like this:
+
+[[geomorphmap1.png]]
 
 The problem with this random assignment method is we now have four, unconnected segments: 
 
@@ -62,5 +67,7 @@ I think a combination of 1 and 3 might be the best solution. lets say we eight i
     [0,1,2]
     [3,4,5,6,7,8,9,a,b,d,e,f]
     [c]
+
+[[geomorphmap1.png]]
 
 This strikes me as a fairly sane balance.
