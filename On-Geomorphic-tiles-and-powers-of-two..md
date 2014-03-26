@@ -68,6 +68,6 @@ I think a combination of 1 and 3 might be the best solution. lets say we eight i
     [3,4,5,6,7,8,9,a,b,d,e,f]
     [c]
 
-[[geomorphmap1.png]]
+[[geomorphmap2.png]]
 
 This strikes me as a fairly sane balance.
