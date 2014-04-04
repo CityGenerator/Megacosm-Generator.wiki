@@ -4,15 +4,15 @@ This is from CityGenerator; it is deprecated, but might be worth keeping around.
 Per kjdavies suggestion, this is an attempt to document each bit of data and what I want from it.
 
 * Summary
-* * City Name
-* * City ID
-* * Region ID
-* * Region Name
-* * Morality (random keyword)
-* * Ethics (random keyword)
-* * city size-type
-* * population
-* * region name
+** City Name
+** City ID
+** Region ID
+** Region Name
+** Morality (random keyword)
+** Ethics (random keyword)
+** city size-type
+** population
+** region name
 ** number of districts
 ** climate
 
