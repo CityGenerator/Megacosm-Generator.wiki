@@ -4,6 +4,7 @@ This is from CityGenerator; it is deprecated, but might be worth keeping around.
 Per kjdavies suggestion, this is an attempt to document each bit of data and what I want from it.
 
 * Summary
+
 ** City Name
 ** City ID
 ** Region ID
@@ -17,6 +18,7 @@ Per kjdavies suggestion, this is an attempt to document each bit of data and wha
 ** climate
 
 * Geography
+
 ** Population breakdown type
 ** Geographical location
 ** has port?
@@ -29,6 +31,7 @@ Per kjdavies suggestion, this is an attempt to document each bit of data and wha
 ** list of neighbors
 
 * Cityscape
+
 ** Number of Roads
 ** Number of Major Roads
 ** side of the city with a port (if there is one)
@@ -39,17 +42,21 @@ Per kjdavies suggestion, this is an attempt to document each bit of data and wha
 ** street construction
 ** street pattern
 ** Districts
+
 *** List of random districts
 ** Housing
+
 *** Poor/average/wealthy housing breakdown
 *** number of abandoned houses
 ** Businesses
+
 *** list of businesses
 *** number of each business
 *** number of specialists for each business
 *** total buildings
 *** total specialists
 * Government
+
 ** Type of Primary Power
 ** Primary Power Alignment
 ** Secondary power
@@ -59,8 +66,10 @@ Per kjdavies suggestion, this is an attempt to document each bit of data and wha
 ** Quality of Freedom of Religion
 ** Quality of Freedom of Magic usage
 ** Diplomatic Ties
+
 *** list of relationships with neighbors (must be coherent between neighbors)
 ** Crime and Punishment
+
 *** Crime Rate
 *** Law Enforcement
 *** Law Enforcer
@@ -81,11 +90,13 @@ Per kjdavies suggestion, this is an attempt to document each bit of data and wha
 ** Battle Prowess
 
 * Population
+
 ** Children percentage
 ** elderly percentage
 ** city age
 ** list of races and percentages
 ** Race Relations
+
 *** List of race relations
 
 * Economy
@@ -93,16 +104,21 @@ Per kjdavies suggestion, this is an attempt to document each bit of data and wha
 ** Magic attitude
 ** Education attitude
 ** Resources
+
 *** list of resources
 ** Taverns
+
 *** List of Taverns with varying details
 ** Local Info
+
 *** List of local trades
 
 * Current Events
+
 ** time of arrival
 ** visible citizens
 ** Weather
+
 *** Sky
 *** air
 *** wind
@@ -110,8 +126,11 @@ Per kjdavies suggestion, this is an attempt to document each bit of data and wha
 *** fog
 *** thunder/precip if any
 ** Events
+
 *** list of events
 ** Citizens
+
 *** list of citizens with varying details
 ** Travelers
+
 *** list of travelers with varying details and plot
