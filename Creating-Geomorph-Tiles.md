@@ -4,7 +4,7 @@ The Geomorph tiles for the Geomorphdungeon Generator is surprisingly simple. Let
 
 We're going to presume you're familiar with  Git, Github and Gimp for this exercise; introductions to both are out of the scope of this document.
 
-One thing that will be crucial however is the [Export Layers - Python GIMP plug-in](http://registry.gimp.org/node/28268)- download it, throw it in your plug-ins/ directory and make sure it's executable; it'll save your a lot of tedium.
+One thing that will be crucial however is the [Export Layers - Python GIMP plug-in](http://registry.gimp.org/node/28268)- download it, throw it in your plug-ins/ directory and make sure it's executable; it'll save you a lot of tedium.
 
 ## Getting Started
 
@@ -24,14 +24,14 @@ For our example, we'll be using "bubba", who is creating a "cavern" tileset.
 * Pay attention to which sides are "open" (Connects to tiles) and which sides are "closed"(no connections). This varies according to layer group.
 * Remember that you are carving out emptiness in solid rock- each layer should be more or less solid black (rock walls) or transparent (emptiness).
 * Pay attention to the alignment of connectors.
-* Keep your layernames simple. avoid #'s as they can cause problems with parsing later on.
-* Familiarize yourself with "View -> Snap to Guides;" You'll be enabling and disabling it often.
+* Keep your layer names simple. avoid #'s as they can cause problems with parsing later on.
+* Familiarize yourself with "View -> Snap to Guides;" you'll be enabling and disabling it often.
 
 ## Understanding the XCF File
 
-Each layer group (0 through 5) represents a "type" of tile indicating where the connectors are. to other tiles.  Only tile 5 is a true Geomorphic tile since all 4 sides contain the same type of connector.
+Each layer group (0 through 5) represents a "type" of tile indicating where the connectors are to other tiles.  Only tile 5 is a true Geomorphic tile since all 4 sides contain the same type of connector.
 ### Type 0
-Tiles of this type have no connections to their neighbors; This could either be a solid black tile, or a small, unconnected room with a hidden entrance.
+Tiles of this type have no connections to their neighbors; this could either be a solid black tile, or a small, unconnected room with a hidden entrance.
 ### Type 1
 Tiles of this type have a connector on the top (don't worry, they will be rotated by the map code to emulate connectors on other sides). Note that there are two openings- they should range from 40-80px and 120-160px, and are marked with guidelines.
 ### Type 2
