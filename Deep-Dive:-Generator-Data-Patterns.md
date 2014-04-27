@@ -51,7 +51,7 @@ There's a lot going on in these lines, so I'll try and break down each section
 Hence what those score really represent is the percentage chance it has of being selected, with the number below it being the lower end of the range, and it's own score being the higher end of the range.
 
 ### The Text (JSON)
-You'll notice the text area looks like some sorta special code- it's called JSON. Redis simply treats it as a string, but the python code takes another step and creates an object out of it. This gives us the ability to associated many different types of data with a single information point- using a json string gives us that ability.
+You'll notice the text area looks like some sorta special code- it's called JSON. Redis simply treats it as a string, but the python code takes another step and creates an object out of it. This gives us the ability to associate many different types of data with a single information point- using a JSON string gives us that ability.
 
 I should also mention the seemingly redundant "score" value that's included. That's a lazy shortcut I took to simplify some code, which is outside the scope of this conversation. The important part is to make sure it matches the actual score.
 
