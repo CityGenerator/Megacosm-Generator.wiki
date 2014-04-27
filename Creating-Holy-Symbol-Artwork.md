@@ -2,7 +2,7 @@ It's the little touches that really bring megacosm generator to life. Take for e
 
 # Ankh Me
 
-For simplicity's sake, we'll start at the top of [the list](https://github.com/CityGenerator/Megacosm-Generator/blob/develop/data/deity.data#L338) with the Ankh, favorite holy symbol of ancient egyptians and the key of life.
+For simplicity's sake, we'll start at the top of [the list](https://github.com/CityGenerator/Megacosm-Generator/blob/develop/data/deity.data#L338) with the Ankh, favorite holy symbol of ancient Egyptians and the key of life.
 
 ## Picking a Base Image
 
@@ -45,7 +45,7 @@ Divided is kinda different- find the best place to split the object in half and 
 
 Clone the original layer group, then hide the other groups, and rename the new group to "double".
 
-A Double symbol could be done multiple ways, depending on the base symbol; they might be side-by side, overlapping slightly, a mirror image, or above one another. You will also have to shink your symbol to get it to fit peacefully with another symbol-the ankh is resized from 500px to 300 or 400px.
+A Double symbol could be done multiple ways, depending on the base symbol; they might be side-by side, overlapping slightly, a mirror image, or above one another. You will also have to shrink your symbol to get it to fit peacefully with another symbol-the ankh is resized from 500px to 300 or 400px.
 
 Whatever you choose, make sure it can't be mistaken for two of a single version of the symbol. The Ankhs, for example, have overlapping and merged limbs, whereas the axes are mirrored.
 
@@ -71,7 +71,7 @@ These can be accomplished by literally flipping the image or rotating it. In gen
 
 ## All About Branding
 
-The following I took from texas cattle branding- circling, rocking and swinging. I'm not too picky about the implementation as long as it matches the images style and isn't overly detailed.
+The following I took from Texas cattle branding- circling, rocking and swinging. I'm not too picky about the implementation as long as it matches the images style and isn't overly detailed.
 
 ![Ankh circled](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhcircled.png)
 ![Ankh swinging](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhswinging.png)
