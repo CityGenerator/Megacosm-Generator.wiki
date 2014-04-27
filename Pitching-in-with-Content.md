@@ -48,7 +48,7 @@ Unfortunately there is no simple way to refresh your fork; your best bet is to m
 * click the **new pull request** button
 * click the edit button
 * change the base fork to your develop branch
-* click "compare across forks" if it's avaiable
+* click "compare across forks" if it's available
 * change the head fork to Megacosm Generator's develop branch
 * click "Click to create a pull request for this comparison" text at the top
 * add a title and message (to yourself), then click "send pull request"
