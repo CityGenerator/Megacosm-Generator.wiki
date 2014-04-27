@@ -76,7 +76,7 @@ For comparison's sake, here's what I have done:
 
 ## Moving Forward
 
-So, what needs focus? Let break them up into groups:
+So, what needs focus? Lets break them up into groups:
 
 ### Content / Simple Text
 
