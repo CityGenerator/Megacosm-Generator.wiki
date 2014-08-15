@@ -2,7 +2,9 @@ To gamify other parts of MM, we should discuss what possibilities are out there.
 
 * Mining (bejeweled style tile-matching game)
 * Gathering (?)
+* Scavenging (?)
 * Combat (ff-style turn based RPG)
-* Pirates! (Gradius style sidescroller to escape)
+* Pirates! (Gradius style sidescroller to dodge meteors and hostile fire)
 * Exploration (minesweeper-style to discover resource pools)
 * Cantina (multiple games of chance to gamble your resources)
+
