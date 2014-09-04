@@ -1,5 +1,8 @@
 So, what do I actually want from a city generation page? After this past campaign, I've had to rethink what it should contain.
 
+My goal is a page to generate a city for a pickup game with no preparation time.
+
+
 # Primary Needs
 * A name and description (no more than three lines)
 * A random commoner to answer questions
