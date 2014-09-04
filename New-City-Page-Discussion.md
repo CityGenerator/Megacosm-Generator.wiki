@@ -11,5 +11,7 @@ My goal is a page to generate a city for a pickup game with no preparation time.
 * a job board
 
 # Secondary Needs
+* the "feel" of the city- Imposing, restrictive, calm, happy, etc
+* what's happening in the city *right now*
 * a place to buy supplies
 * a place to sell loot
