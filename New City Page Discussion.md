@@ -12,3 +12,4 @@ My goal is a page to generate a city for a pickup game with no preparation time.
 
 # Secondary Needs
 * a place to buy supplies
+* a place to sell loot
