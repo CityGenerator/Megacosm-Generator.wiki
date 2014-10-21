@@ -35,7 +35,8 @@ TODO: Figure out a sane way to generate these.
 
 
 # Next Steps
-0 Generate Terrain
-0 code cleanup
-0 spike object-based grid
-0 Primary Road Generation
+
+0. Generate Terrain
+0. code cleanup
+0. spike object-based grid
+0. Primary Road Generation
