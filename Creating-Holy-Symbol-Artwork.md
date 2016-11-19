@@ -21,7 +21,7 @@ For simplicity's sake, we'll start at the top of [the list](https://github.com/C
 
 6. create a transparent layer underneath of your drawing, switch to that layer, and then fill the selected area with white; What you're left with is something like this:
 
-![Ankh](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankh.png)
+![Ankh](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankh.png)
 
 This is where layer groupings come in handy. Take the layers you just created and place them in a layer group, entitled "original", or something like that. We'll be cloning this for all future layers.
 
@@ -31,15 +31,15 @@ Clone the original layer group, then hide the original group, and rename the new
 
 Broken is fairly easy- you simply break the image in two as if it were a piece of chocolate. I draw a dividing line, select half, cut and paste it to it's own layer, and move it slightly askew. Afterwards I touch up the break line to be nice and obvious. Finally I delete the white background layer and recreate it to ensure that my symbol is still transparent:
 
-![AnkhBroken](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhbroken.png)
+![AnkhBroken](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhbroken.png)
 
 Fragmented is similar, just more pieces:
 
-![AnkhFragmented](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhfragmented.png)
+![AnkhFragmented](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhfragmented.png)
 
 Divided is kinda different- find the best place to split the object in half and slice it with a solid black line, then twist the parts to open the split:
 
-![Ankhdivided](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhdivided.png)
+![Ankhdivided](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhdivided.png)
 
 ## Double it and triple it
 
@@ -49,15 +49,15 @@ A Double symbol could be done multiple ways, depending on the base symbol; they 
 
 Whatever you choose, make sure it can't be mistaken for two of a single version of the symbol. The Ankhs, for example, have overlapping and merged limbs, whereas the axes are mirrored.
 
-![AnkhBroken](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhdouble.png)
+![AnkhBroken](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhdouble.png)
 
-![AxeDouble](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/axedouble.png)
+![AxeDouble](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/axedouble.png)
 
 You'll also notice that the handle of the axe does in fact have color; a little bit is ok, as long as different deities colors are still prevalent.
 
 To triple it, shrink them down a little more and place a third symbol between and above the other two, creating a pyramid.
 
-![AxeTriple](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/axetriple.png)
+![AxeTriple](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/axetriple.png)
 
 Note that for the triple, all three items are oriented the same way- this does not need to be the case as long as it's obviously a triad of the same symbol.
 
@@ -65,35 +65,35 @@ Note that for the triple, all three items are oriented the same way- this does n
 
 These can be accomplished by literally flipping the image or rotating it. In general, the image should rotate to the right for consistency's sake, but that's not a solid rule. Tilted should be 8-45 degrees, sideways should be a full 90 degrees.
 
-![Ankh upside down](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhupside-down.png)
-![Ankh tilted](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhtilted.png)
-![Ankh sideways](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhsideways.png)
+![Ankh upside down](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhupside-down.png)
+![Ankh tilted](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhtilted.png)
+![Ankh sideways](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhsideways.png)
 
 ## All About Branding
 
 The following I took from Texas cattle branding- circling, rocking and swinging. I'm not too picky about the implementation as long as it matches the images style and isn't overly detailed.
 
-![Ankh circled](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhcircled.png)
-![Ankh swinging](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhswinging.png)
-![Ankh rocking](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhrocking.png)
+![Ankh circled](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhcircled.png)
+![Ankh swinging](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhswinging.png)
+![Ankh rocking](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhrocking.png)
 
 ## Fire it up
 
 The final version is "burning"... This could appear in several different ways- I'm open to new implementations. I achieved this by using bars of red, white and yellow, then dragging the smudge tool back and forth dozens of times. I'm sure there's a more efficient way.
 
-![Ankh burning](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/ankhburning.png)
+![Ankh burning](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/ankhburning.png)
 
-![Axe burning](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/static/images/deity/axeburning.png)
+![Axe burning](https://raw.githubusercontent.com/CityGenerator/Megacosm-Generator/develop/megacosm/static/images/deity/axeburning.png)
 
 ## Give it a Try!
 
 So, like what you see and are familiar with Gimp? I could use some help.
 
-The current list can be found [here](https://github.com/CityGenerator/Megacosm-Generator/tree/develop/static/images/deity). This contains everything that I've done and checked in.
+The current list can be found [here](https://github.com/CityGenerator/Megacosm-Generator/tree/develop/megacosm/static/images/deity). This contains everything that I've done and checked in.
 
 1. The simplest way to get started is to fork the repo.
 
-2. Once you have the repo downloaded, open [others.xcf](https://github.com/CityGenerator/Megacosm-Generator/blob/develop/static/images/deity/others.xcf) and select a given symbol to work on (and make sure it doesn't already exist!). Make sure to let me know that you're working on it.
+2. Once you have the repo downloaded, open [others.xcf](https://github.com/CityGenerator/Megacosm-Generator/blob/develop/megacosm/static/images/deity/others.xcf) and select a given symbol to work on (and make sure it doesn't already exist!). Make sure to let me know that you're working on it.
 
 3. Once you have a symbol to work with, save it as it's own xcf file.
 
